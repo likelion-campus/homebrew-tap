@@ -1,6 +1,6 @@
 cask "poke-token-bar-team" do
-  version "2.5.649"
-  sha256 "926ad3fec03523c9e8c29661f4e1dee5d433078fd19afeea643fed268c65684e"
+  version "2.5.650"
+  sha256 "a6360d2656231b3edde8c52c9a0330378fafb5ed601852645cdeaef9a14799e0"
 
   url "https://github.com/likelion-campus/PokeTokenBar/releases/download/v#{version}/PokeTokenBar.zip"
   name "PokeTokenBar Team"
